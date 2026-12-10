@@ -3,7 +3,7 @@
  "package": "felloff",
  "version": "1.0.0",
  "title": "مكتبة felloff للغة APL",
- "description": "مكتبة felloff للغة APL. كلمات عربية للغة APL تلف حزمة felloff.",
+ "description": "قراءة ترويسات YAML في الملفات النصية بأسماء عربية: من الملف أو التدفّق وتحويلها إلى قاموس.",
  "entry": "felloff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
